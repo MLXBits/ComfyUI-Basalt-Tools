@@ -1,0 +1,13 @@
+# Safe broad mapping generated during skill activation.
+# Refine into semantic groups after verifying source-to-test coverage.
+[groups.repository]
+paths = [
+  "__init__.py",
+  "*.py",
+]
+python_tests = [
+  "tests/test_basalt_tools.py",
+]
+frontend_tests = [
+
+]
